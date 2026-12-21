@@ -1,0 +1,21 @@
+# SSeMU Launcher - update folder
+Options -Indexes
+DirectoryIndex version.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Only version.php and news.php run; nothing inside the version folders is executed
+    RewriteRule ^[0-9]+\.[0-9]{2}\.[0-9]{2}/.*\.(php[0-9]?|phtml|phar|cgi|pl|py|sh)$ - [F,L,NC]
+    RewriteRule \.(tmp|bak|log)$ - [F,L,NC]
+</IfModule>
+
+<IfModule mod_headers.c>
+    <FilesMatch "(\.php|update\.txt)$">
+        Header set Cache-Control "no-cache, no-store, must-revalidate"
+    </FilesMatch>
+</IfModule>
+
+<IfModule mod_mime.c>
+    AddType application/octet-stream .bmd .ozj .ozt .ozb .ozd .ozp .att .map .obj .dat .exe .dll .wav .ogg .mp3 .ini .cfg
+    AddType text/plain .txt
+</IfModule>
