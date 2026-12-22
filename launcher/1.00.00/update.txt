@@ -1,2 +1,8 @@
-; SSeMU Launcher - files of version 1.00.00
-; path <TAB> CRC32 <TAB> size.  ?path = only if the player does not have it.  -path = delete that file.
+; SSeMU Launcher - files of version 1.00.00
+; path <TAB> CRC32 <TAB> size.  ?path = only if the player does not have it.  -path = delete that file.
+?Config.ini	23C02FF8	2828
+Launcher.dat	027C3244	293
+Launcher.exe	2C9A2E41	1295400
+LauncherTheme.dat	AA0AFE4C	1200405
+Main.dat	C7BFE9D7	992337
+Main.exe	8C5B9025	4124672
